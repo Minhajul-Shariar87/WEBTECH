@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+<h1>Registration</h1>
+<table>
+    <thead>
+        <tr>
+            <td>
+            <form method="post">
+    <fieldset>
+
+        <legend>General Information</legend>
+        
+        <table>
+        <thead>
+              <!-- FIRST NAME TABLE -->
+               <tr>
+                <th>
+                  <label for="fname"><b>First Name</b></label>
+                </th>
+                <th>
+                     <label for="fname">:</label>
+                </th>
+
+                <th>
+                   <input type ="text" name="fname" id="name">
+                </th>
+               </tr>
+
+
+        </thead>
+        <thead>
+            
+              <!-- LAST NAME TABLE -->
+               <tr>
+                <th>
+                  <label for="lname"><b>Last Name</b></label>
+                </th>
+                <th>
+                     <label for="lname">:</label>
+                </th>
+
+                <th>
+                   <input type ="text" name="lname" id="lname">
+                </th>
+               </tr>
+        </thead>
+        <thead>
+            <tr>
+                <th>
+                 <label for="fname"><b>Gender</b></label>
+                </th>
+                <th>
+                    <label for="fname">:</label>
+                </th>
+                <th>
+                     <input type ="radio" name="male" id="male">
+                     <label for="male"><b>Male</b></label>
+
+                     <input type ="radio" name="female" id="male">
+                     <label for="female"><b>Female</b></label>
+                </th>
+                
+            </tr>
+        </thead>
+        <thead>
+            <tr>
+                <th>
+                      <!-- Father name -->
+                <label for="faname"><b>Father's Name</b></label>
+                </th>
+
+                <th>
+                <label for="faname">:</label>
+                </th>
+              
+                <th>
+                   <input type="text" id="name" class="faname"> 
+
+                    <!-- Choose file -->
+
+                 <!-- <input type="file" id="file" class="file"> -->
+                </th>
+            </tr>
+        </thead>
+        <thead>
+            <tr>
+                <th>
+ <!-- Mother name -->
+
+    <label for="mname" id="mname" class="fname"><b>Mother's Name</b></label>
+                </td>
+
+                <th>
+                   <label for="mname" id="mname" class="fname">:</label>
+                </th>
+
+                <th>
+                  <input type="text" id="mname" class="mname"> 
+                </th>
+            </tr>
+        </thead>
+        <thead>
+            <tr>
+                <th>
+                <label for="bgroup" id="bgroup" class="bgroup">Blood Group</label>
+                </th>
+
+                <th>
+                <label for="bgroup" id="bgroup" class="bgroup">:</label>
+                
+                </th>
+
+                <th>
+<select name="blood_group" id="blood_group">
+        <option value="A+">A+</option>
+        <option value="B+">B+</option>
+        <option value="O+">O+</option>
+        <option value="B-">B-</option>
+    </select>
+            </th>
+            </tr>
+        </thead>
+        <thead>
+            <tr>
+                <th>
+<label for="religion" id="religion" class="religion"><b>Religion</b></label>
+                </th>
+
+                <th>
+                    <label for="religion" id="religion" class="religion">:</label>
+                </th>
+
+                <th>
+<select name="religion" id="religion">
+        <option value="islam">Islam</option>
+        <option value="christ">Christian</option>
+        <option value="hindu">Hindu</option>
+        <option value="budha">Budha</option>
+    </select> 
+                </th>
+            </tr>
+        </thead>
+        </table>
+       
+ 
+
+   
+
+
+
+
+    
+
+
+    
+   
+   
+
+  
+
+    
+     
+
+    <!-- Religion -->
+     
+    
+    
+    </fieldset>
+    
+
+
+</form>
+            </td>
+
+            <td>
+    <!-- Contact info -->
+     
+    
+<form action="POST">
+     <fieldset>
+        <legend>Contact Information</legend>
+    <!-- Email -->
+     <table>
+        <thead>
+            <tr>
+                <th>
+ <label for="fname"><b>Email</b></label>
+                </th>
+
+                <th>
+                     <label for="fname">:</label>
+                </th>
+                <th>
+ <input type ="email" name="fname" id="name">
+                </th>
+            </tr>
+
+            <tr>
+                <th>
+<label for="lname"><b>Phone/Mobile</b></label>
+                </th>
+                <th>
+                    <label for="lname"><b>:</b></label>
+                </th>
+                <th>
+<input type ="text" name="lname" id="lname">
+                </th>
+            </tr>
+
+            <tr>
+                <th>
+<label for="lname"><b>Website</b></label>
+                </th>
+                <th>
+                    <label for="lname"><b>:</b></label>
+                </th>
+                <th>
+<input type ="url" name="lname" id="lname">
+                </th>
+            </tr>
+
+            <tr>
+                <th>
+<label for="lname"><b>Address</b></label>
+                </th>
+                <th>
+                    <label for="lname"><b>:</b></label>
+                </th>
+                <th>
+ <fieldset>
+        <legend>Present Address</legend>
+        <table>
+           <thead>
+            <tr> 
+                <td>
+                    <!-- Combo box -->
+                <select name="country" id="country">
+                    <option value="bd">Bangladesh</option>
+                    <option value="">India</option>
+                    <option value="">Japan</option>
+                    <option value="">Malaysia</option>
+                </select>
+                </td>
+                
+                <td>
+                 <!-- City -->
+                 <select name="city" id="city">
+                    <option value="">Dhaka</option>
+                    <option value="">New Delhi</option>
+                    <option value="">Tokyo</option>
+                    <option value="">Kualalampur</option>
+                 </select>
+
+                </td>
+               
+            </tr>
+            <tr>
+                <td colspan="2">
+                 
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Road/Street/City"></textarea>
+
+                </td>
+
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="text" placeholder="Post Code">
+                </td>
+            </tr>
+           </thead>
+        </table>
+    </fieldset>
+                </th>
+            </tr>
+        </thead>
+     </table>
+    
+   
+
+  
+
+   
+
+
+     <!--  Address -->
+   
+   
+     </fieldset>
+</form>
+            </td>
+
+        <td>
+            <!-- start -->
+             <form  method="post">
+    <fieldset>
+        <legend>Account Information</legend>
+         <!-- Username -->
+          <table>
+            <thead>
+                <tr>
+                    <th>
+ <label for="faname"><b>User Name</b></label>
+                    </th>
+                    <th>
+                         <label for="faname"><b>:</b></label>
+                    </th>
+
+                    <th>
+ <input type="text" id="name" class="faname">
+                    </th>
+                </tr>
+
+                <tr>
+                   
+                    <th>
+ <label for="faname"><b>Password</b></label>
+                    </th>
+<th>
+     <label for="faname"><b>:</b></label>
+</th>
+                    <th>
+ <input type="password" id="name" class="faname">
+                    </th>
+
+                </tr>
+
+                <tr>
+                    <th>
+               <label for="faname"><b>Confirm Password</b></label>
+                    </th>
+
+                    <th>
+                        <label for="faname"><b>:</b></label>
+                    </th>
+
+                    <th>
+<input type="password" id="name" class="faname">
+                    </th>
+                </tr>
+            </thead>
+          </table>
+   
+   
+
+
+
+    </fieldset>
+</form>
+
+<button type="submit">Register</button>
+
+        </td>
+        </tr>
+    </thead>
+</table>
+
+
+
+
+
+
+</body>
+</html>
