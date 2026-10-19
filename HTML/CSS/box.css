@@ -1,0 +1,17 @@
+.border{
+    background-color: green;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+
+}
+
+/* .border div{
+    background-color: azure;
+    border: 2px solid blue;
+    height: 100px;
+    width: 100px;
+    
+} */
+/* .item2{
+    position: absolute;
+} */
